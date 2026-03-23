@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartTab — Modern POS for Restaurants & Bars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo">Smart<span>Tab</span></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact" class="btn btn--outline btn--sm">Contact Sales</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-glow"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="badge__dot"></span>
+          Trusted by 2,000+ venues nationwide
+        </div>
+        <h1 class="hero__headline">
+          Run Your Venue<br />
+          <span class="gradient-text">Smarter. Faster.<br />More Profitably.</span>
+        </h1>
+        <p class="hero__sub">
+          Stop losing money to slow service and missed orders. SmartTab gives your staff the tools to turn every table faster, every shift stronger, and every dollar accounted for.
+        </p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary btn--lg">Get a Free Demo</a>
+          <a href="#features" class="btn btn--ghost btn--lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            See It In Action
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><strong>35%</strong><span>Faster table turns</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><strong>$0</strong><span>Setup fee</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><strong>24/7</strong><span>Live support</span></div>
+        </div>
+      </div>
+      <div class="hero__mockup">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="app-bar">
+              <div class="app-bar__left">
+                <div class="app-icon">☰</div>
+              </div>
+              <div class="app-bar__center">
+                <div class="app-name">Tom <span class="app-tag">T5</span></div>
+              </div>
+              <div class="app-bar__right">
+                <div class="app-icon">⏱</div>
+                <div class="app-icon">🖨</div>
+              </div>
+            </div>
+            <div class="tab-bar">
+              <div class="tab-item tab-item--active">DISCOUNT <span>$0</span></div>
+              <div class="tab-item">TO GO</div>
+            </div>
+            <div class="order-area">
+              <div class="order-empty">
+                <div class="order-icon">
+                  <svg width="64" height="64" viewBox="0 0 100 100" fill="none">
+                    <ellipse cx="50" cy="82" rx="30" ry="6" fill="rgba(107,92,231,0.2)"/>
+                    <path d="M20 70 Q25 45 40 40 Q50 35 55 30 Q65 20 70 35 Q75 50 65 60 Q55 70 40 72 Z" fill="rgba(107,92,231,0.15)" stroke="rgba(107,92,231,0.4)" stroke-width="1.5"/>
+                    <circle cx="62" cy="28" r="8" fill="rgba(107,92,231,0.2)" stroke="rgba(107,92,231,0.4)" stroke-width="1.5"/>
+                    <path d="M28 68 Q30 60 36 55 Q42 50 46 44" stroke="rgba(107,92,231,0.4)" stroke-width="1.5" fill="none"/>
+                  </svg>
+                </div>
+                <p>TAP TO ADD ITEMS<br/>TO YOUR ORDER</p>
+              </div>
+              <div class="fab">+</div>
+            </div>
+            <div class="action-bar">
+              <div class="action-btn">COLLAPSE</div>
+              <div class="action-btn">MERGE</div>
+              <div class="action-btn">SPLIT<br/>PAYMENT</div>
+            </div>
+            <div class="totals-bar">
+              <span>Total &nbsp;$0</span>
+              <span>Paid &nbsp;$0</span>
+            </div>
+            <div class="close-tab-btn">CLOSE TAB</div>
+          </div>
+          <div class="phone-notch"></div>
+        </div>
+        <div class="mockup-glow"></div>
+        <div class="floating-card card-1">
+          <div class="fc-icon">⚡</div>
+          <div>
+            <strong>Order Sent</strong>
+            <span>Table 5 · 0.3s</span>
+          </div>
+        </div>
+        <div class="floating-card card-2">
+          <div class="fc-icon">💳</div>
+          <div>
+            <strong>Split Payment</strong>
+            <span>4 ways · Processed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- LOGO STRIP -->
+  <section class="logos">
+    <div class="container">
+      <p class="logos__label">Powering top venues across the country</p>
+      <div class="logos__track">
+        <div class="logos__inner">
+          <span>Applebee's</span>
+          <span>Revolution Bar</span>
+          <span>The Tap Room</span>
+          <span>Nighthawk Lounge</span>
+          <span>Union Square Café</span>
+          <span>The Pour House</span>
+          <span>Harbor Grille</span>
+          <span>Applebee's</span>
+          <span>Revolution Bar</span>
+          <span>The Tap Room</span>
+          <span>Nighthawk Lounge</span>
+          <span>Union Square Café</span>
+          <span>The Pour House</span>
+          <span>Harbor Grille</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section__header">
+        <div class="section__tag">Features</div>
+        <h2>Everything your venue needs.<br /><span class="gradient-text">Nothing it doesn't.</span></h2>
+        <p>SmartTab is purpose-built for high-volume environments — fast, reliable, and stupid simple to learn.</p>
+      </div>
+      <div class="features__grid">
+
+        <div class="feature-card feature-card--large">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Tab Management</h3>
+          <p>Open, merge, transfer, and close tabs with a single tap. Designed for the chaos of a real Friday night.</p>
+          <div class="feature-card__visual">
+            <div class="mini-tabs">
+              <div class="mini-tab mini-tab--active">T1 · Open</div>
+              <div class="mini-tab">T2 · $124</div>
+              <div class="mini-tab">T3 · $89</div>
+              <div class="mini-tab mini-tab--merge">Merge ↗</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          </div>
+          <h3>Split Payments</h3>
+          <p>Split any bill evenly, by item, or by custom amounts. Multiple payment types at once.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Real-Time Sync</h3>
+          <p>Every device stays in sync instantly. No more running to the bar for updates — it just works.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3>Live Analytics</h3>
+          <p>See sales, tips, and server performance in real time. Make data-driven calls on the fly.</p>
+        </div>
+
+        <div class="feature-card feature-card--large">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Staff Management</h3>
+          <p>Role-based access, clock-in/out, tip pooling, and shift reports — all inside SmartTab. No third-party apps needed.</p>
+          <div class="feature-card__visual">
+            <div class="staff-avatars">
+              <div class="avatar">TM</div>
+              <div class="avatar">JK</div>
+              <div class="avatar">AR</div>
+              <div class="avatar avatar--more">+8</div>
+            </div>
+            <div class="staff-stat">
+              <span>Avg tips tonight</span>
+              <strong>$47 / server</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5 19.79 19.79 0 0 1 1.61 4.9 2 2 0 0 1 3.58 2.72h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>Real humans, real fast. We pick up in under 2 minutes — because your Friday night can't wait.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how section" id="how-it-works">
+    <div class="container">
+      <div class="section__header">
+        <div class="section__tag">How It Works</div>
+        <h2>Up and running in<br /><span class="gradient-text">under 15 minutes.</span></h2>
+        <p>No tech team needed. If you can use an iPhone, you can run SmartTab.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step__number">01</div>
+          <div class="step__content">
+            <h3>Download & Sign Up</h3>
+            <p>Install SmartTab from the App Store, create your venue profile, and add your menu items. Takes about 5 minutes.</p>
+          </div>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__number">02</div>
+          <div class="step__content">
+            <h3>Configure Your Floor</h3>
+            <p>Map your tables, set up sections, assign servers. Drag-and-drop layout editor — no complicated setup wizard.</p>
+          </div>
+        </div>
+        <div class="step__connector"></div>
+        <div class="step">
+          <div class="step__number">03</div>
+          <div class="step__content">
+            <h3>Start Taking Orders</h3>
+            <p>Go live immediately. Your team will be up to speed in one shift — it's that intuitive.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO / SOCIAL PROOF NUMBERS -->
+  <section class="bento section">
+    <div class="container">
+      <div class="bento__grid">
+        <div class="bento-card bento-card--accent">
+          <div class="bento-card__number">2M+</div>
+          <div class="bento-card__label">Orders processed monthly</div>
+          <div class="bento-card__bg-shape"></div>
+        </div>
+        <div class="bento-card">
+          <div class="bento-card__number">35%</div>
+          <div class="bento-card__label">Average increase in table turns</div>
+        </div>
+        <div class="bento-card">
+          <div class="bento-card__number">99.9%</div>
+          <div class="bento-card__label">Uptime SLA guaranteed</div>
+        </div>
+        <div class="bento-card bento-card--wide">
+          <div class="bento-card__text-block">
+            <h3>Works on hardware you already own.</h3>
+            <p>iPad, iPhone, or Android — SmartTab runs everywhere. No proprietary terminals required.</p>
+          </div>
+          <div class="device-icons">
+            <div class="device-icon">📱</div>
+            <div class="device-icon">📱</div>
+            <div class="device-icon">🖥</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section__header">
+        <div class="section__tag">Pricing</div>
+        <h2>Simple pricing.<br /><span class="gradient-text">No surprises.</span></h2>
+        <p>All plans include unlimited devices, free onboarding, and 24/7 support.</p>
+      </div>
+      <div class="pricing__grid">
+
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <h3>Starter</h3>
+            <p>Perfect for small cafes & quick service</p>
+          </div>
+          <div class="pricing-card__price">
+            <span class="price__amount">$79</span>
+            <span class="price__period">/ month</span>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="check">✓</span> Up to 3 devices</li>
+            <li><span class="check">✓</span> Menu management</li>
+            <li><span class="check">✓</span> Basic analytics</li>
+            <li><span class="check">✓</span> Email support</li>
+            <li class="disabled"><span>✗</span> Split payments</li>
+            <li class="disabled"><span>✗</span> Staff management</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full">Get Started</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured">
+          <div class="pricing-card__badge">Most Popular</div>
+          <div class="pricing-card__header">
+            <h3>Pro</h3>
+            <p>For full-service restaurants & bars</p>
+          </div>
+          <div class="pricing-card__price">
+            <span class="price__amount">$149</span>
+            <span class="price__period">/ month</span>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="check">✓</span> Unlimited devices</li>
+            <li><span class="check">✓</span> Full menu management</li>
+            <li><span class="check">✓</span> Advanced analytics</li>
+            <li><span class="check">✓</span> Split & merge payments</li>
+            <li><span class="check">✓</span> Staff management</li>
+            <li><span class="check">✓</span> 24/7 phone support</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full">Start Free Trial</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <h3>Enterprise</h3>
+            <p>Multi-location & high-volume venues</p>
+          </div>
+          <div class="pricing-card__price">
+            <span class="price__amount">Custom</span>
+          </div>
+          <ul class="pricing-card__features">
+            <li><span class="check">✓</span> Everything in Pro</li>
+            <li><span class="check">✓</span> Multi-location dashboard</li>
+            <li><span class="check">✓</span> Custom integrations</li>
+            <li><span class="check">✓</span> Dedicated account manager</li>
+            <li><span class="check">✓</span> Custom reporting</li>
+            <li><span class="check">✓</span> SLA guarantee</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <div class="section__tag">Reviews</div>
+        <h2>Loved by the people<br /><span class="gradient-text">who use it every night.</span></h2>
+      </div>
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"SmartTab cut our average ticket time in half. The split payment feature alone saves us 20 minutes on a busy Saturday."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar">MR</div>
+            <div>
+              <strong>Marcus R.</strong>
+              <span>Owner, The Pour House · Chicago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"We switched from a legacy POS and trained our entire staff in one evening. The UI just makes sense. Our servers love it."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar">JL</div>
+            <div>
+              <strong>Jessica L.</strong>
+              <span>GM, Union Square Café · NYC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"The real-time analytics are a game changer. I can see which servers are crushing it and which tables need attention — from my phone."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar">DK</div>
+            <div>
+              <strong>David K.</strong>
+              <span>Director of Ops, Nighthawk Group</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta section" id="contact">
+    <div class="container">
+      <div class="cta__inner">
+        <div class="cta__glow"></div>
+        <div class="section__tag">Get Started</div>
+        <h2>Ready to upgrade<br /><span class="gradient-text">your operation?</span></h2>
+        <p>Book a 20-minute demo and see SmartTab running live. No commitment required.</p>
+        <form class="cta__form" id="ctaForm">
+          <div class="form__row">
+            <input type="text" placeholder="Your name" required />
+            <input type="email" placeholder="Work email" required />
+          </div>
+          <div class="form__row">
+            <input type="tel" placeholder="Phone number" />
+            <input type="text" placeholder="Venue name" />
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full">
+            Book My Free Demo →
+          </button>
+          <p class="form__note">No credit card. No pressure. Just a demo.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">Smart<span>Tab</span></a>
+        <p>The modern POS for restaurants, bars, and everything in between.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#">Integrations</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 SmartTab. All rights reserved.</span>
+        <span>Built for the hospitality industry.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
